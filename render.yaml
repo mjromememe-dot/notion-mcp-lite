@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: notion-mcp-lite
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python mcp_server.py
+    envVars:
+      - key: NOTION_TOKEN
+        sync: false
